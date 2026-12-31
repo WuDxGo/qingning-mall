@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#2c3e50"/><stop offset="1" stop-color="#4ca1af"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#g)"/>
+  <circle cx="640" cy="130" r="190" fill="#ffffff" opacity="0.12"/>
+  <circle cx="200" cy="690" r="230" fill="#ffffff" opacity="0.10"/>
+  <rect x="56" y="56" width="688" height="688" rx="44" fill="#ffffff" opacity="0.14"/>
+  <rect x="84" y="84" width="146" height="52" rx="26" fill="#ffffff" opacity="0.28"/>
+  <text x="106" y="118" font-size="26" font-weight="700" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, Hiragino Sans GB, sans-serif">细节图</text>
+  <text x="400" y="420" font-size="260" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji">🍚</text>
+  <text x="400" y="628" font-size="42" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, Hiragino Sans GB, sans-serif">IH 智能电饭煲</text>
+  <text x="400" y="686" font-size="22" letter-spacing="3" text-anchor="middle" fill="#ffffff" opacity="0.85" font-family="Arial, sans-serif">QINGNING MALL</text>
+</svg>

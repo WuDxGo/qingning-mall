@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#f857a6"/><stop offset="1" stop-color="#ff5858"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="600" fill="url(#g)"/>
+  <circle cx="860" cy="110" r="180" fill="#ffffff" opacity="0.12"/>
+  <circle cx="120" cy="520" r="220" fill="#ffffff" opacity="0.10"/>
+  <text x="150" y="330" font-size="180" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji">💄</text>
+  <text x="330" y="210" font-size="54" font-weight="700" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, Hiragino Sans GB, sans-serif">丝绒哑光口红</text>
+  <rect x="330" y="248" width="120" height="6" rx="3" fill="#ffffff" opacity="0.8"/>
+  <text x="330" y="318" font-size="30" fill="#ffffff" opacity="0.95" font-family="Microsoft YaHei, PingFang SC, Hiragino Sans GB, sans-serif">7 天无理由退换 · 极速退款</text>
+  <text x="330" y="372" font-size="30" fill="#ffffff" opacity="0.95" font-family="Microsoft YaHei, PingFang SC, Hiragino Sans GB, sans-serif">全国大部分地区包邮 · 运费险</text>
+  <text x="330" y="470" font-size="22" letter-spacing="4" fill="#ffffff" opacity="0.75" font-family="Arial, sans-serif">QINGNING MALL · 品质保障</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#f7971e"/><stop offset="1" stop-color="#ffd200"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#g)"/>
+  <circle cx="1050" cy="90" r="170" fill="#ffffff" opacity="0.12"/>
+  <circle cx="140" cy="400" r="190" fill="#ffffff" opacity="0.10"/>
+  <circle cx="930" cy="330" r="60" fill="#ffffff" opacity="0.12"/>
+  <!-- 纯装饰背景：标题/副标题/按钮由页面 HTML 叠加渲染，SVG 内不再绘制文字，避免双层文字重叠 -->
+  <circle cx="820" cy="230" r="210" fill="#ffffff" opacity="0.14"/>
+  <text x="880" y="250" font-size="190" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji">🥜</text>
+  <text x="1110" y="390" font-size="28" text-anchor="end" fill="#ffffff" opacity="0.8" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji">☕ 🍚 🍎</text>
+</svg>
